@@ -19,4 +19,7 @@ Do not commit `.env.local`; it is ignored via `.env*` in `.gitignore`.
 npm install
 npm run dev
 ```
+
+```
 0x35B5cb5eBE961d3af653dE848b425893F349388a
+```
